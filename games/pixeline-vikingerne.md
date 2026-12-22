@@ -33,7 +33,7 @@ parent: Games
 
 * [SafeDiscLoader2](/ForgottenGames/fixes-and-patches/safediscloader2dll.html) - Required to play the game
 
-* [GDI Scaling Patch](/ForgottenGames/fixes-and-patches/gdiscalingpatch.html) - Fixes scaling, makes the game fullscreen
+* Game prompts for resolution change upon startup. Click yes!
 
 <hr>
 
@@ -60,4 +60,4 @@ The CD/DVD/iso must be mounted for the game to play.
 ## Known limitations:
 
 * Needs the CD/DVD/iso mounted
-* The game only displays in fullscreen with the GDI Scaling Patch
+* No support for resolutions above 1080p Full HD
